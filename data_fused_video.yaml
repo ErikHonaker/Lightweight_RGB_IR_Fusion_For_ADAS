@@ -1,0 +1,21 @@
+path: C:/Users/erikh/Documents/5554/project/data/FLIR_ADAS_v2
+
+train: video_fused_split/train
+val: video_fused_split/val
+
+names:
+  0: person
+  1: bike
+  2: car
+  3: motor
+  4: bus
+  5: train
+  6: truck
+  7: light
+  8: hydrant
+  9: sign
+  10: dog
+  11: skateboard
+  12: stroller
+  13: scooter
+  14: other vehicle
